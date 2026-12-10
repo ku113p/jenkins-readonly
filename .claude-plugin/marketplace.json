@@ -1,6 +1,7 @@
 {
   "name": "jenkins-readonly",
   "owner": { "name": "ku113p" },
+  "metadata": { "description": "Read-only Jenkins access for coding agents." },
   "plugins": [
     {
       "name": "jenkins-readonly",
