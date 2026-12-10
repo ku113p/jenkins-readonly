@@ -43,6 +43,13 @@ Each user gets their own; nothing is shipped in this repository.
    | `JENKINS_USERNAME` | the Jenkins user name |
    | `JENKINS_PASSWORD` | the API token (not your password) |
 
+   Optional:
+
+   | Variable | Default | Meaning |
+   |---|---|---|
+   | `JENKINS_TIMEOUT` | `60` in Claude Code; set it yourself for Codex (mcp-jenkins alone defaults to `5`) | seconds per Jenkins request |
+   | `JENKINS_VERIFY_SSL` | `true` | `false` only for a Jenkins with a self-signed certificate you trust |
+
    Windows (PowerShell, then restart the terminal and the agent):
 
    ```powershell

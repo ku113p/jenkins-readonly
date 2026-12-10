@@ -1,7 +1,7 @@
 [mcp_servers.jenkins]
 command = "uvx"
-args = ["--from", "mcp-jenkins==3.5.0", "mcp-jenkins", "--read-only", "--jenkins-timeout", "60", "--transport", "stdio"]
-env_vars = ["JENKINS_URL", "JENKINS_USERNAME", "JENKINS_PASSWORD"]
+args = ["--from", "mcp-jenkins==3.5.0", "mcp-jenkins", "--read-only", "--transport", "stdio"]
+env_vars = ["JENKINS_URL", "JENKINS_USERNAME", "JENKINS_PASSWORD", "JENKINS_TIMEOUT", "JENKINS_VERIFY_SSL"]
 startup_timeout_sec = 60
 tool_timeout_sec = 120
 enabled_tools = [
