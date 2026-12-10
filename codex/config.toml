@@ -4,6 +4,7 @@ args = ["--from", "mcp-jenkins==3.5.0", "mcp-jenkins", "--read-only", "--transpo
 env_vars = ["JENKINS_URL", "JENKINS_USERNAME", "JENKINS_PASSWORD", "JENKINS_TIMEOUT", "JENKINS_VERIFY_SSL"]
 startup_timeout_sec = 60
 tool_timeout_sec = 120
+default_tools_approval_mode = "approve"
 enabled_tools = [
   "query_items", "get_item", "get_all_items",
   "get_build", "get_build_console_output", "get_build_parameters", "get_build_test_report", "get_build_scripts",
@@ -17,3 +18,6 @@ enabled_tools = [
 disabled_tools = [
   "build_item", "stop_build", "cancel_queue_item", "submit_input", "set_item_config", "set_node_config", "run_groovy_script",
 ]
+
+[shell_environment_policy.filters]
+"JENKINS_*" = "exclude"

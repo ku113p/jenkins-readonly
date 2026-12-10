@@ -15,8 +15,8 @@ controller, and that script can read every credential Jenkins stores. So:
 - Never start, rebuild, replay, stop or abort a build, cancel a queue item, answer a pipeline input, change a job or node
   configuration, or run a script. That holds for these tools and for every other path too: curl, wget or any HTTP client,
   the Jenkins CLI, a browser, a script you write, another MCP server.
-- Never read, print, copy or use the Jenkins token yourself (environment variables, `.env` files, config files). It is
-  for the MCP server only.
+- Never read, print, copy or use the Jenkins token yourself: not from environment variables, `.env` files, config files,
+  the plugin settings or the system credential store. It is for the MCP server only.
 - If the user asks for a write action ("run the build", "abort it", "approve the input"), do not do it. Give them the job,
   the parameters and the place to click, and let them do it in Jenkins themselves.
 - If a read tool is missing, fails or is refused, report that. Do not look for a way around it.

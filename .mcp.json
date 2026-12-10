@@ -4,11 +4,11 @@
       "command": "uvx",
       "args": ["--from", "mcp-jenkins==3.5.0", "mcp-jenkins", "--read-only", "--transport", "stdio"],
       "env": {
-        "JENKINS_URL": "${JENKINS_URL}",
-        "JENKINS_USERNAME": "${JENKINS_USERNAME}",
-        "JENKINS_PASSWORD": "${JENKINS_PASSWORD}",
-        "JENKINS_TIMEOUT": "${JENKINS_TIMEOUT:-60}",
-        "JENKINS_VERIFY_SSL": "${JENKINS_VERIFY_SSL:-true}"
+        "JENKINS_URL": "${user_config.jenkins_url}",
+        "JENKINS_USERNAME": "${user_config.jenkins_username}",
+        "JENKINS_PASSWORD": "${user_config.jenkins_api_token}",
+        "JENKINS_TIMEOUT": "${user_config.jenkins_timeout}",
+        "JENKINS_VERIFY_SSL": "${user_config.jenkins_verify_ssl}"
       }
     }
   }

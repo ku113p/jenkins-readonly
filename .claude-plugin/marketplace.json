@@ -7,7 +7,7 @@
       "name": "jenkins-readonly",
       "source": "./",
       "description": "Read-only Jenkins for Claude Code: mcp-jenkins with --read-only, a write-blocking hook and a usage skill.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }
