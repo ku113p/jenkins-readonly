@@ -7,6 +7,8 @@ plugins. It cannot start, stop, rebuild, cancel, approve or reconfigure anything
 
 It is built on the open-source [mcp-jenkins](https://pypi.org/project/mcp-jenkins/) server (MIT), pinned to 3.5.0.
 
+Unofficial, not affiliated with the Jenkins project.
+
 ## Why read only is mandatory
 
 A Jenkins API token carries its owner's rights. With a normal developer account that means starting deploys, aborting
