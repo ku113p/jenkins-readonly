@@ -1,0 +1,19 @@
+[mcp_servers.jenkins]
+command = "uvx"
+args = ["--from", "mcp-jenkins==3.5.0", "mcp-jenkins", "--read-only", "--jenkins-timeout", "60", "--transport", "stdio"]
+env_vars = ["JENKINS_URL", "JENKINS_USERNAME", "JENKINS_PASSWORD"]
+startup_timeout_sec = 60
+tool_timeout_sec = 120
+enabled_tools = [
+  "query_items", "get_item", "get_all_items",
+  "get_build", "get_build_console_output", "get_build_parameters", "get_build_test_report", "get_build_scripts",
+  "get_all_build_artifacts", "get_build_artifact", "get_build_artifact_url",
+  "get_running_builds", "get_all_queue_items", "get_queue_item", "get_pending_inputs",
+  "get_item_config", "get_item_parameters", "get_all_nodes", "get_node", "get_node_config",
+  "get_all_views", "get_view",
+  "get_all_plugins", "get_plugin", "get_plugins_with_problems", "get_plugins_with_backup", "get_plugins_with_updates",
+  "get_plugin_dependency_graph",
+]
+disabled_tools = [
+  "build_item", "stop_build", "cancel_queue_item", "submit_input", "set_item_config", "set_node_config", "run_groovy_script",
+]

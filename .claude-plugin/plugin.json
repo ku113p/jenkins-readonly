@@ -1,0 +1,9 @@
+{
+  "name": "jenkins-readonly",
+  "version": "0.1.0",
+  "description": "Read-only Jenkins for Claude Code: the mcp-jenkins server pinned and started with --read-only, a hook that blocks every Jenkins write tool, and a skill that tells the agent how to read builds and never change anything.",
+  "author": { "name": "ku113p" },
+  "license": "MIT",
+  "repository": "https://github.com/ku113p/jenkins-readonly",
+  "keywords": ["jenkins", "ci", "mcp", "read-only"]
+}

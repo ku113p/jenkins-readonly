@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "jenkins": {
+      "command": "uvx",
+      "args": ["--from", "mcp-jenkins==3.5.0", "mcp-jenkins", "--read-only", "--jenkins-timeout", "60", "--transport", "stdio"],
+      "env": {
+        "JENKINS_URL": "${JENKINS_URL}",
+        "JENKINS_USERNAME": "${JENKINS_USERNAME}",
+        "JENKINS_PASSWORD": "${JENKINS_PASSWORD}"
+      }
+    }
+  }
+}

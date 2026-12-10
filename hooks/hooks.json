@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.*jenkins.*__(build_item|stop_build|cancel_queue_item|submit_input|set_item_config|set_node_config|run_groovy_script)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Blocked by jenkins-readonly: Jenkins is read only here. Do not retry or look for another way; tell the user which job and parameters to run and let them do it in Jenkins.' >&2; exit 2"
+          }
+        ]
+      }
+    ]
+  }
+}
